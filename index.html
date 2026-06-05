@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Картки кімнат бастіону — D&D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="no-print hero">
+    <div>
+      <p class="eyebrow">D&D 2024 • Bastion Facilities</p>
+      <h1>Картки кімнат бастіону</h1>
+      <p>Готові картки для перегляду та друку. Текст взято з файлу «Комнаты замка.docx».</p>
+    </div>
+    <div class="actions">
+      <button onclick="window.print()">Надрукувати</button>
+      <button id="compactBtn" type="button">Компактний режим</button>
+    </div>
+  </div>
+
+  <div class="no-print toolbar">
+    <input id="search" type="search" placeholder="Пошук кімнати або правила…" />
+    <select id="levelFilter"><option value="all">Усі рівні</option><option value="5 рівня">5 рівень</option><option value="9 рівня">9 рівень</option></select>
+    <select id="orderFilter"><option value="all">Усі накази</option><option>Craft</option><option>Trade</option><option>Recruit</option><option>Harvest</option><option>Research</option><option>Empower</option></select>
+  </div>
+
+  <main class="cards" id="cards">
+    
+<article class="card" data-title="арканна лабораторія" data-level="5 рівня" data-order="Craft">
+  <header class="card-head craft">
+    <div class="num">01</div>
+    <div class="title-wrap"><div class="icon">✦</div><h2>Арканна Лабораторія</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Здатність використовувати Arcane Focus або інструмент як Spellcasting Focus</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag craft">Craft</span></div>
+  </section>
+  <section class="content">
+    <p>Арканна лабораторія — це місце для спокійних досліджень, яке містить один або більше столів і книжкових полиць.</p><div class="soft-gap"></div><h3>Чар Арканної Лабораторії (Arcane Study Charm)</h3><p>Після завершення Довгого Відпочинку у вашому бастіоні ви отримуєте магічний Чар (див. “Supernatural Gifts” у розділі 3), який триває 7 днів або до моменту використання.</p><p>Цей Чар дозволяє вам накласти Identify без витрати комірки заклинань або матеріальних компонентів. Ви не можете отримати цей Чар знову, поки він у вас ще є.</p><div class="soft-gap"></div><h3>Опції Крафту (Craft Options)</h3><p>Коли ви віддаєте наказ Craft цьому об’єкту, оберіть одну з наступних опцій:</p><div class="soft-gap"></div><h3>Craft: Arcane Focus<br>Ви доручаєте найманцю об’єкта створити Arcane Focus. Робота займає 7 днів і не коштує грошей. Предмет залишається у вашому бастіоні, поки ви його не заберете.</h3><div class="soft-gap"></div><h3>Craft: Book<br>Ви доручаєте найманцю створити порожню книгу. Робота займає 7 днів і коштує 10 GP. Книга залишається у вашому бастіоні, поки ви її не заберете.</h3><div class="soft-gap"></div><h3>Craft: Magic Item (Arcana)<br>Якщо ваш рівень 9 або вище, ви можете доручити найманцю створити звичайний (Common) або незвичайний (Uncommon) магічний предмет, обраний вами з таблиць Аркани у розділі 7.</h3><p>Об’єкт має всі необхідні інструменти для створення предмета, а найманець володіє цими інструментами, а також навичкою Arcana.</p><p>Див. розділ “Crafting Magic Items” у главі 7 для визначення часу та вартості створення.</p><p>Якщо предмет дозволяє накладати заклинання, ви повинні створювати його особисто (найманець може допомагати), і ви повинні мати всі ці заклинання підготовленими щодня протягом усього часу створення.</p>
+  </section>
+</article>
+<article class="card" data-title="збройова" data-level="5 рівня" data-order="Trade">
+  <header class="card-head trade">
+    <div class="num">02</div>
+    <div class="title-wrap"><div class="icon">⚔</div><h2>Збройова</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag trade">Trade</span></div>
+  </section>
+  <section class="content">
+    <p>Збройова містить манекени для демонстрації обладунків, гаки для щитів, стійки для зберігання зброї та скрині для боєприпасів.</p><div class="soft-gap"></div><h3>Trade: Заповнити Збройову (Stock Armory)</h3><p>Коли ви віддаєте наказ Trade цьому об’єкту, ви доручаєте найманцю укомплектувати Збройову обладунками, щитами, зброєю та боєприпасами.</p><p>Це спорядження коштує вам 100 GP плюс додатково 100 GP за кожного Захисника Бастіону у вашому бастіоні. Якщо у вашому бастіоні є Smithy, загальна вартість зменшується вдвічі.</p><div class="soft-gap"></div><p>Поки ваша Збройова укомплектована, Захисників Бастіону складніше вбити.</p><p>Коли будь-яка подія змушує вас кидати кубики, щоб визначити, чи втрачає бастіон одного або більше своїх захисників (див. “Bastion Events” наприкінці цього розділу), кидайте 1d8 замість кожного d6, який зазвичай використовувався б.</p><p>Після завершення події все спорядження у Збройовій витрачається незалежно від того, скільки Захисників Бастіону у вас залишилося або скільки ви втратили. Це залишає Збройову спустошеною, доки ви знову не віддасте наказ Trade цьому об’єкту та не оплатите її повторне укомплектування.</p>
+  </section>
+</article>
+<article class="card" data-title="казарма" data-level="5 рівня
+Передумова: Відсутня
+Простір: Просторий
+Найманці: 1
+Наказ: Recruit" data-order="">
+  <header class="card-head default">
+    <div class="num">03</div>
+    <div class="title-wrap"><div class="icon">🛡</div><h2>Казарма</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag default">Recruit</span></div>
+  </section>
+  <section class="content">
+    <p>Бастіон може мати більше ніж одну Казарму, кожна з яких облаштована як спальне приміщення для до дванадцяти Захисників Бастіону.</p><div class="soft-gap"></div><h3>Recruit: Захисники Бастіону (Bastion Defenders)</h3><p>Кожного разу, коли ви віддаєте наказ Recruit цьому об’єкту, до чотирьох Захисників Бастіону приєднуються до вашого бастіону та отримують місце в цій Казармі.</p><p>Набір не потребує витрат грошей. Ви не можете віддати наказ Recruit цьому об’єкту, якщо він повністю заповнений.</p><div class="soft-gap"></div><p>Ведіть облік Захисників Бастіону, розміщених у кожній із ваших Казарм. Якщо ви втрачаєте Захисників, видаляйте їх зі свого списку.</p><p>За бажанням, надавайте своїм Захисникам Бастіону імена та характери.</p><div class="soft-gap"></div><h3>Розширення Об’єкта (Enlarging the Facility)</h3><p>Ви можете розширити свою Казарму до об’єкта розміру Величезний (Vast), витративши 2,000 GP.</p><p>Казарма розміру Vast може вмістити до двадцяти п’яти Захисників Бастіону.</p>
+  </section>
+</article>
+<article class="card" data-title="сад" data-level="5 рівня" data-order="Harvest">
+  <header class="card-head harvest">
+    <div class="num">04</div>
+    <div class="title-wrap"><div class="icon">❧</div><h2>Сад</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag harvest">Harvest</span></div>
+  </section>
+  <section class="content">
+    <p>Бастіон може мати більше ніж один Сад. Кожного разу, коли ви додаєте Сад до свого бастіону, оберіть його тип із таблиці Типи Саду.</p><p>Перебуваючи у своєму бастіоні, ви можете наказати найманцю змінити тип Саду на інший. Ця робота займає 21 день, протягом якого в цьому об’єкті не може відбуватися жодна інша діяльність.</p><div class="soft-gap"></div><h3>Harvest: Урожай Саду (Garden Growth)</h3><p>Коли ви віддаєте наказ Harvest цьому об’єкту, ви доручаєте найманцю зібрати ресурси із Саду відповідно до таблиці Типи Саду.</p><p>Робота займає 7 днів і не коштує грошей.</p><div class="soft-gap"></div><h3>Розширення Об’єкта (Enlarging the Facility)</h3><p>Ви можете розширити свій Сад до об’єкта розміру Величезний (Vast), витративши 2,000 GP.</p><p>Сад розміру Vast еквівалентний двом Просторим Садам і може містити два однакових типи або два різних типи Саду.</p><p>Коли ви віддаєте наказ Harvest для Саду розміру Vast, кожна його частина дає власний урожай.</p><p>Сад розміру Vast отримує одного додаткового найманця.</p><div class="soft-gap"></div><h3>Типи Саду (Garden Types)</h3><div class="table-wrap"><table><tr><th>Тип Саду</th><th>Опис</th><th>Урожай</th></tr><tr><td>Декоративний (Decorative)</td><td>Естетично привабливий сад, наповнений квітами та топіаріями</td><td>Десять вишуканих квіткових букетів (вартістю 5 GP кожен), десять флаконів парфумів або десять свічок</td></tr><tr><td>Харчовий (Food)</td><td>Сад із смачними грибами або овочами</td><td>Раціони їжі на 100 днів</td></tr><tr><td>Трав’яний (Herb)</td><td>Сад рідкісних трав, деякі з яких мають лікувальні властивості</td><td>Трави для створення або десяти Healer’s Kits, або одного Potion of Healing</td></tr><tr><td>Отруйний (Poison)</td><td>Сад із рослинами та грибами, з яких можна видобувати отрути та протиотрути</td><td>Рослини для створення або двох флаконів Antitoxin, або одного флакону Basic Poison</td></tr></table></div><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="бібліотека" data-level="5 рівня" data-order="">
+  <header class="card-head default">
+    <div class="num">05</div>
+    <div class="title-wrap"><div class="icon">📚</div><h2>Бібліотека</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag default">Research</span></div>
+  </section>
+  <section class="content">
+    <p>Ця Бібліотека містить колекцію книг, а також один або більше письмових столів і крісел для читання.</p><div class="soft-gap"></div><h3>Research: Тематичні Знання (Topical Lore)</h3><p>Коли ви віддаєте наказ Research цьому об’єкту, ви доручаєте найманцю дослідити певну тему.</p><p>Тема може бути легендою, відомою подією або місцем, значущою особою, типом істот або відомим предметом.</p><p>Робота займає 7 днів. Після завершення дослідження найманець отримує до трьох достовірних фактів про цю тему, які раніше були вам невідомі, і передає ці знання під час наступної розмови з вами.</p><p>Яку саме інформацію ви дізнаєтеся — визначає Майстер Підземелля (DM).</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="святилище" data-level="5 рівня" data-order="">
+  <header class="card-head default">
+    <div class="num">06</div>
+    <div class="title-wrap"><div class="icon">✚</div><h2>Святилище</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Здатність використовувати Holy Symbol або Druidic Focus як Spellcasting Focus</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag default">Craft</span></div>
+  </section>
+  <section class="content">
+    <p>У цьому об’єкті виставлені символи вашої віри, а також є тихе місце для поклоніння.</p><div class="soft-gap"></div><h3>Чар Святилища (Sanctuary Charm)</h3><p>Після завершення Довгого Відпочинку у вашому бастіоні ви отримуєте магічний Чар (див. “Supernatural Gifts” у розділі 3), який триває 7 днів або до моменту використання.</p><p>Цей Чар дозволяє вам один раз накласти Healing Word без витрати комірки заклинань. Ви не можете отримати цей Чар знову, поки він у вас ще є.</p><div class="soft-gap"></div><h3>Craft: Священний Фокус (Sacred Focus)</h3><p>Коли ви віддаєте наказ Craft цьому об’єкту, ви доручаєте найманцю створити Druidic Focus (дерев’яний посох) або Holy Symbol.</p><p>Робота займає 7 днів і не коштує грошей. Предмет залишається у вашому бастіоні, доки ви його не заберете.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="кузня" data-level="5 рівня" data-order="Craft">
+  <header class="card-head craft">
+    <div class="num">07</div>
+    <div class="title-wrap"><div class="icon">⚒</div><h2>Кузня</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>2</span></div>
+    <div><b>Наказ</b><span class="tag craft">Craft</span></div>
+  </section>
+  <section class="content">
+    <p>Ця Кузня містить горн, ковадло та інші інструменти, необхідні для створення зброї, обладунків та іншого спорядження.</p><div class="soft-gap"></div><h3>Опції Крафту (Craft Options)</h3><p>Коли ви віддаєте наказ Craft цьому об’єкту, оберіть одну з наступних опцій:</p><div class="soft-gap"></div><h3>Craft: Інструменти Коваля (Smith’s Tools)<br>Найманці об’єкта створюють будь-які предмети, які можна виготовити за допомогою Smith’s Tools, використовуючи правила з Player’s Handbook.</h3><div class="soft-gap"></div><h3>Craft: Магічний Предмет (Armament)<br>Якщо ваш рівень 9 або вище, ви можете доручити найманцям створити звичайний (Common) або незвичайний (Uncommon) магічний предмет, обраний вами з таблиць Armaments у розділі 7.</h3><p>Об’єкт має всі необхідні інструменти для створення предмета, а найманці володіють цими інструментами, а також навичкою Arcana.</p><p>Див. розділ “Crafting Magic Items” у главі 7 для визначення часу та вартості створення.</p><p>Якщо предмет дозволяє накладати заклинання, ви повинні створювати його особисто (найманці можуть допомагати), і ви повинні мати всі ці заклинання підготовленими щодня протягом усього часу створення.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="склад" data-level="5 рівня" data-order="Trade">
+  <header class="card-head trade">
+    <div class="num">08</div>
+    <div class="title-wrap"><div class="icon">▣</div><h2>Склад</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag trade">Trade</span></div>
+  </section>
+  <section class="content">
+    <p>Склад — це прохолодне, темне приміщення, призначене для зберігання товарів із таблиці Trade Goods у розділі 7 та розділі 6 Player’s Handbook.</p><div class="soft-gap"></div><h3>Trade: Товари (Goods)</h3><p>Коли ви віддаєте наказ Trade цьому об’єкту, його найманець протягом наступних 7 днів займається закупівлею немагічних предметів загальною вартістю до 500 GP і зберігає їх на Складі, або використовує цей час для продажу товарів зі Складу.</p><p>Ви оплачуєте повну вартість усіх покупок. Максимальна вартість закупівель збільшується до 2,000 GP на 9 рівні та до 5,000 GP на 13 рівні.</p><div class="soft-gap"></div><p>Коли ви продаєте товари зі свого Складу, покупець платить вам на 10% більше, ніж стандартна ціна.</p><p>Цей прибуток зростає до:</p><p>20% на 9 рівні</p><p>50% на 13 рівні</p><p>100% на 17 рівні</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="майстерня" data-level="5 рівня" data-order="Craft">
+  <header class="card-head craft">
+    <div class="num">09</div>
+    <div class="title-wrap"><div class="icon">⚙</div><h2>Майстерня</h2><div class="subtitle">Об’єкт бастіону 5 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>3</span></div>
+    <div><b>Наказ</b><span class="tag craft">Craft</span></div>
+  </section>
+  <section class="content">
+    <p>Ця Майстерня — це творчий простір, де можна створювати корисні предмети.</p><div class="soft-gap"></div><h3>Інструменти Ремісника (Artisan’s Tools)</h3><p>Майстерня оснащена шістьма різними видами Artisan’s Tools, обраними з наступного списку:</p><p>Carpenter’s Tools</p><p>Cobbler’s Tools</p><p>Glassblower’s Tools</p><p>Jeweler’s Tools</p><p>Leatherworker’s Tools</p><p>Mason’s Tools</p><p>Painter’s Tools</p><p>Potter’s Tools</p><p>Tinker’s Tools</p><p>Weaver’s Tools</p><p>Woodcarver’s Tools</p><div class="soft-gap"></div><h3>Опції Крафту (Craft Options)</h3><p>Коли ви віддаєте наказ Craft цьому об’єкту, оберіть одну з наступних опцій:</p><div class="soft-gap"></div><h3>Craft: Спорядження для Пригод (Adventuring Gear)<br>Найманці створюють будь-які предмети, які можна виготовити за допомогою інструментів, обраних під час додавання Майстерні до бастіону (див. вище), використовуючи правила з Player’s Handbook.</h3><div class="soft-gap"></div><h3>Craft: Магічний Предмет (Implement)<br>Якщо ваш рівень 9 або вище, ви можете доручити найманцям створити звичайний (Common) або незвичайний (Uncommon) магічний предмет, обраний вами з таблиць Implements у розділі 7.</h3><p>Об’єкт має всі необхідні інструменти для створення предмета, а найманці володіють цими інструментами, а також навичкою Arcana.</p><p>Див. розділ “Crafting Magic Items” у главі 7 для визначення часу та вартості створення.</p><p>Якщо предмет дозволяє накладати заклинання, ви повинні створювати його особисто (найманці можуть допомагати), і ви повинні мати всі ці заклинання підготовленими щодня протягом усього часу створення.</p><div class="soft-gap"></div><h3>Джерело Натхнення (Source of Inspiration)</h3><p>Після повного Короткого Відпочинку у вашій Майстерні ви отримуєте Heroic Inspiration.</p><p>Ви не можете отримати цю перевагу знову, доки не завершите Довгий Відпочинок.</p><div class="soft-gap"></div><h3>Розширення Об’єкта (Enlarging the Facility)</h3><p>Ви можете розширити свою Майстерню до об’єкта розміру Величезний (Vast), витративши 2,000 GP.</p><p>У цьому випадку Майстерня отримує ще двох найманців і три додаткові Artisan’s Tools (обрані з наведеного вище списку).</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="ігрова зала" data-level="9 рівня" data-order="Trade">
+  <header class="card-head trade">
+    <div class="num">10</div>
+    <div class="title-wrap"><div class="icon">♟</div><h2>Ігрова Зала</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Величезний (Vast)</span></div>
+    <div><b>Найманці</b><span>4</span></div>
+    <div><b>Наказ</b><span class="tag trade">Trade</span></div>
+  </section>
+  <section class="content">
+    <p>Ігрова Зала пропонує розваги, такі як шахи, а також ігри в дартс, карти або кості.</p><div class="soft-gap"></div><h3>Trade: Гральний Дім (Gambling Hall)</h3><p>Коли ви віддаєте наказ Trade цьому об’єкту, найманці перетворюють Ігрову Залу на гральний заклад на 7 днів.</p><p>Наприкінці сьомого дня киньте 1d100 і скористайтеся таблицею нижче, щоб визначити вашу частку виграшу закладу.</p><div class="soft-gap"></div><h3>Виграш (Winnings)</h3><div class="table-wrap"><table><tr><th>1d100</th><th>Виграш</th></tr><tr><td>01–50</td><td>1d6 × 10 GP</td></tr><tr><td>51–85</td><td>2d6 × 10 GP</td></tr><tr><td>86–95</td><td>4d6 × 10 GP</td></tr><tr><td>96–00</td><td>10d6 × 10 GP</td></tr></table></div><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="оранжерея" data-level="9 рівня" data-order="Harvest">
+  <header class="card-head harvest">
+    <div class="num">11</div>
+    <div class="title-wrap"><div class="icon">✿</div><h2>Оранжерея</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag harvest">Harvest</span></div>
+  </section>
+  <section class="content">
+    <p>Оранжерея — це закрите приміщення, де рідкісні рослини та гриби вирощуються у контрольованому кліматі.</p><div class="soft-gap"></div><h3>Плід Відновлення (Fruit of Restoration)</h3><p>Одна рослина у вашій Оранжереї має три магічні плоди. Будь-яка істота, що з’їдає один із цих плодів, отримує ефект заклинання Lesser Restoration.</p><p>Плоди, які не були з’їдені протягом 24 годин після збору, втрачають свою магію.</p><p>Рослина відновлює всі зірвані плоди щодня на світанку, і її неможливо пересадити без загибелі.</p><div class="soft-gap"></div><h3>Опції Урожаю (Harvest Options)</h3><p>Коли ви віддаєте наказ Harvest цьому об’єкту, оберіть одну з наступних опцій:</p><div class="soft-gap"></div><h3>Harvest: Лікувальні Трави (Healing Herbs)<br>Ви доручаєте найманцю створити Potion of Healing (greater) із лікувальних трав.</h3><p>Робота займає 7 днів і не коштує грошей.</p><div class="soft-gap"></div><h3>Harvest: Отрута (Poison)<br>Ви доручаєте найманцю видобути одну дозу отрути з рідкісних рослин або грибів.</h3><p>Оберіть тип отрути з наступних варіантів: Assassin’s Blood, Malice, Pale Tincture або Truth Serum.</p><p>Див. розділ “Poison” у главі 3 для ефектів кожної отрути. Після видобутку отруту можна зберігати у флаконі.</p><p>Робота займає 7 днів і не коштує грошей.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="лабораторія" data-level="9 рівня" data-order="Craft">
+  <header class="card-head craft">
+    <div class="num">12</div>
+    <div class="title-wrap"><div class="icon">⚗</div><h2>Лабораторія</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag craft">Craft</span></div>
+  </section>
+  <section class="content">
+    <p>Лабораторія містить місця для зберігання алхімічних матеріалів і робочі зони для створення різноманітних сумішей.</p><div class="soft-gap"></div><h3>Опції Крафту (Craft Options)</h3><p>Коли ви віддаєте наказ Craft цьому об’єкту, оберіть одну з наступних опцій:</p><div class="soft-gap"></div><h3>Craft: Алхімічні Інструменти (Alchemist’s Supplies)<br>Найманець об’єкта створює будь-які предмети, які можна виготовити за допомогою Alchemist’s Supplies, використовуючи правила з Player’s Handbook та розділу 7 цієї книги.</h3><div class="soft-gap"></div><h3>Craft: Отрута (Poison)<br>Ви доручаєте найманцю створити флакон, що містить одну дозу отрути.</h3><p>Отрута повинна бути однією з наступних: Burnt Othur Fumes, Essence of Ether або Torpor.</p><p>Робота займає 7 днів, і ви повинні оплатити половину вартості цієї отрути.</p><p>Див. розділ “Poison” у главі 3 для опису ефектів і вартості отрут.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="сакристія" data-level="9 рівня" data-order="Craft">
+  <header class="card-head craft">
+    <div class="num">13</div>
+    <div class="title-wrap"><div class="icon">☩</div><h2>Сакристія</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Здатність використовувати Holy Symbol або Druidic Focus як Spellcasting Focus</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag craft">Craft</span></div>
+  </section>
+  <section class="content">
+    <p>Сакристія слугує приміщенням для підготовки та зберігання священних предметів і релігійного облачення.</p><div class="soft-gap"></div><h3>Опції Крафту (Craft Options)</h3><p>Коли ви віддаєте наказ Craft цьому об’єкту, оберіть одну з наступних опцій:</p><div class="soft-gap"></div><h3>Craft: Свята Вода (Holy Water)<br>Ви доручаєте найманцю створити флакон Holy Water.</h3><p>Робота займає 7 днів і не коштує грошей. Ви можете витратити GP під час створення, щоб підвищити силу Святої Води.</p><p>За кожні витрачені 100 GP (максимум до 500 GP) шкода, яку завдає Свята Вода, збільшується на 1d8.</p><div class="soft-gap"></div><h3>Craft: Магічний Предмет (Relic)<br>Ви доручаєте найманцю створити звичайний (Common) або незвичайний (Uncommon) магічний предмет, обраний вами з таблиць Relics у розділі 7.</h3><p>Об’єкт має всі необхідні інструменти для створення предмета, а найманець володіє цими інструментами, а також навичкою Arcana.</p><p>Див. розділ “Crafting Magic Items” у главі 7 для визначення часу та вартості створення.</p><p>Якщо предмет дозволяє накладати заклинання, ви повинні створювати його особисто (найманець може допомагати), і ви повинні мати всі ці заклинання підготовленими щодня протягом усього часу створення.</p><div class="soft-gap"></div><h3>Відновлення Заклять (Spell Refreshment)</h3><p>Наявність Сакристії дозволяє вам відновити одну витрачену комірку заклинань рівня 5 або нижче після повного Короткого Відпочинку у вашому бастіоні.</p><p>Ви не можете отримати цю перевагу знову, доки не завершите Довгий Відпочинок.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="скрипторій" data-level="9 рівня" data-order="Craft">
+  <header class="card-head craft">
+    <div class="num">14</div>
+    <div class="title-wrap"><div class="icon">✒</div><h2>Скрипторій</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag craft">Craft</span></div>
+  </section>
+  <section class="content">
+    <p>Скрипторій містить письмові столи та приладдя для письма.</p><div class="soft-gap"></div><h3>Опції Крафту (Craft Options)</h3><p>Коли ви віддаєте наказ Craft цьому об’єкту, оберіть одну з наступних опцій:</p><div class="soft-gap"></div><h3>Craft: Копія Книги (Book Replica)<br>Ви доручаєте найманцю створити копію немагічної книги.</h3><p>Для цього потрібна порожня книга. Робота займає 7 днів.</p><div class="soft-gap"></div><h3>Craft: Сувій Заклинання (Spell Scroll)<br>Ви доручаєте найманцю створити Spell Scroll, що містить одне заклинання Клірика або Чарівника рівня 3 або нижче.</h3><p>Об’єкт має необхідні Calligrapher’s Supplies, а найманець відповідає всім вимогам для створення сувою.</p><p>Розділ “Crafting Equipment” у Player’s Handbook визначає час і вартість створення сувою, які ви повинні оплатити.</p><div class="soft-gap"></div><h3>Craft: Документи (Paperwork)<br>Ви доручаєте найманцю створити до п’ятдесяти копій брошури, памфлету або іншого друкованого матеріалу.</h3><p>Робота займає 7 днів і коштує 1 GP за копію.</p><p>Без додаткових витрат часу чи грошей найманець може розповсюдити ці документи в одному або кількох місцях у радіусі до 50 миль від вашого бастіону.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="стайня" data-level="9 рівня" data-order="Trade">
+  <header class="card-head trade">
+    <div class="num">15</div>
+    <div class="title-wrap"><div class="icon">♞</div><h2>Стайня</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag trade">Trade</span></div>
+  </section>
+  <section class="content">
+    <p>Бастіон може мати більше ніж одну Стайню. Кожна Стайня, яку ви додаєте до бастіону, постачається з одним верховим конем або верблюдом і двома поні або мулами; див. Player’s Handbook або Monster Manual для їхніх стат-блоків.</p><p>Об’єкт достатньо великий, щоб утримувати трьох Великих істот. Дві Середні істоти займають стільки ж місця, як одна Велика. Найманець об’єкта доглядає за цими тваринами.</p><div class="soft-gap"></div><p>Після того як Звір, який може служити верховою твариною, перебуває в цій Стайні щонайменше 14 днів, усі перевірки Мудрості (Animal Handling), пов’язані з ним, виконуються з перевагою (Advantage).</p><div class="soft-gap"></div><h3>Trade: Тварини (Animals)</h3><p>Коли ви віддаєте наказ Trade цьому об’єкту, ви доручаєте найманцю купити або продати одну чи більше верхових тварин за стандартною ціною, залишаючи придбаних у вашій Стайні.</p><p>Робота займає 7 днів, а Майстер Підземелля (DM) визначає, які саме тварини доступні для покупки — найчастіше це коні, поні та мули.</p><p>Таблиця Mounts and Other Animals у Player’s Handbook містить стандартні ціни для різних верхових тварин. Ви оплачуєте повну вартість усіх покупок.</p><div class="soft-gap"></div><p>Коли ви продаєте верхову тварину зі своєї Стайні, покупець платить вам на 20% більше, ніж стандартна ціна.</p><p>Цей прибуток зростає до:</p><p>50% на 13 рівні</p><p>100% на 17 рівні</p><div class="soft-gap"></div><h3>Розширення Об’єкта (Enlarging the Facility)</h3><p>Ви можете розширити свою Стайню до об’єкта розміру Величезний (Vast), витративши 2,000 GP.</p><p>У цьому випадку Стайня може утримувати до шести Великих істот.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="коло телепортації" data-level="9 рівня" data-order="Recruit">
+  <header class="card-head recruit">
+    <div class="num">16</div>
+    <div class="title-wrap"><div class="icon">◎</div><h2>Коло Телепортації</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag recruit">Recruit</span></div>
+  </section>
+  <section class="content">
+    <p>На підлозі цієї кімнати викарбуване постійне коло телепортації, створене заклинанням Teleportation Circle.</p><div class="soft-gap"></div><h3>Recruit: Заклинач (Spellcaster)</h3><p>Кожного разу, коли ви віддаєте наказ Recruit цьому об’єкту, його найманець надсилає запрошення дружньому NPC-заклиначу.</p><p>Киньте будь-який кубик. Якщо випадає непарне число — запрошений відмовляється, і ви не отримуєте жодної вигоди від цього наказу. Якщо випадає парне число — запрошений приймає запрошення та прибуває до вашого бастіону через Коло Телепортації.</p><div class="soft-gap"></div><p>Поки ви перебуваєте у своєму бастіоні, ви можете попросити цього заклинача накласти одне заклинання Чарівника (Wizard) рівня 4 або нижче; якщо ваш рівень 17+, максимальний рівень заклинання збільшується до 8.</p><p>Вважається, що заклинач має це заклинання підготовленим. Якщо заклинання має матеріальні компоненти з вартістю, ви повинні оплатити їх перед накладанням.</p><div class="soft-gap"></div><p>Заклинач залишається у бастіоні протягом 14 днів або до моменту, коли він накладе для вас заклинання.</p><p>Він не захищає бастіон і негайно залишає його, якщо бастіон зазнає нападу (див. “Bastion Events” наприкінці розділу).</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="театр" data-level="9 рівня" data-order="Empower">
+  <header class="card-head empower">
+    <div class="num">17</div>
+    <div class="title-wrap"><div class="icon">🎭</div><h2>Театр</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Величезний (Vast)</span></div>
+    <div><b>Найманці</b><span>4</span></div>
+    <div><b>Наказ</b><span class="tag empower">Empower</span></div>
+  </section>
+  <section class="content">
+    <p>Театр містить сцену, закулісну зону для зберігання реквізиту та декорацій, а також місця для невеликої аудиторії.</p><div class="soft-gap"></div><h3>Empower: Театральна Подія (Theatrical Event)</h3><p>Коли ви віддаєте наказ Empower цьому об’єкту, його найманці починають роботу над театральною постановкою або концертом.</p><p>Репетиції та підготовка тривають 14 днів, після чого відбувається щонайменше 7 днів виступів. Виступи можуть тривати необмежено довго, доки не почнеться нова постановка.</p><div class="soft-gap"></div><p>Ви або інший персонаж можете долучитися до постановки наступними способами:</p><div class="soft-gap"></div><p>Композитор / Сценарист (Composer/Writer)<br>Персонаж може написати музику або сценарій для концерту чи постановки, яка ще не почала репетиції.</p><p>Це займає 14 днів.</p><div class="soft-gap"></div><p>Диригент / Режисер (Conductor/Director)<br>Персонаж, який перебуває у бастіоні протягом усього часу постановки, може виконувати роль диригента концерту або режисера постановки.</p><div class="soft-gap"></div><p>Виконавець (Performer)<br>Персонаж, який перебуває у бастіоні протягом усього періоду репетицій, може бути головним виконавцем у одному або кількох виступах.</p><p>Один із найманців Театру може виконувати роль дублера для додаткових виступів.</p><div class="soft-gap"></div><p>Після завершення періоду репетицій кожен персонаж, який долучився до постановки або концерту, може зробити перевірку Харизми (Performance) зі складністю DC 15.</p><p>Якщо кількість успішних перевірок перевищує кількість провалів, ви та всі інші учасники отримуєте Театральний куб (Theater die) — d6.</p><p>Цей куб змінюється на:</p><p>d8 на 13 рівні</p><p>d10 на 17 рівні</p><div class="soft-gap"></div><p>У будь-який момент після завершення репетицій персонаж може витратити свій Театральний куб, щоб кинути його та додати результат до одного кидка D20 Test, одразу після кидка d20.</p><p>Якщо персонаж отримує новий Театральний куб, не витративши попередній — попередній куб втрачається.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="тренувальна зона" data-level="9 рівня" data-order="Empower">
+  <header class="card-head empower">
+    <div class="num">18</div>
+    <div class="title-wrap"><div class="icon">🏹</div><h2>Тренувальна Зона</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Величезний (Vast)</span></div>
+    <div><b>Найманці</b><span>4</span></div>
+    <div><b>Наказ</b><span class="tag empower">Empower</span></div>
+  </section>
+  <section class="content">
+    <p>Бастіон може мати більше ніж одну Тренувальну Зону. Це може бути відкритий двір, гімнастичний зал, музична або танцювальна зала чи складно побудована смуга перешкод із пастками та небезпеками.</p><p>Вона може містити неживі цілі (для тренування зі зброєю), м’які мати та інше обладнання. Один із найманців є досвідченим тренером, а інші виступають як партнери для тренувань.</p><div class="soft-gap"></div><p>Коли Тренувальна Зона стає частиною вашого бастіону, оберіть одного тренера з таблиці Досвідчені Тренери. На кожному ході бастіону ви можете замінити цього тренера на іншого з таблиці.</p><div class="soft-gap"></div><h3>Досвідчені Тренери (Expert Trainers)</h3><div class="table-wrap"><table><tr><th>Тип Тренера</th><th>Ефект Empower</th></tr><tr><td>Експерт Бою (Battle Expert)</td><td>Коли ви отримуєте шкоду від атаки беззбройним ударом (Unarmed Strike) або зброєю, ви можете використати Reaction, щоб зменшити цю шкоду на 1d4</td></tr><tr><td>Експерт Навичок (Skills Expert)</td><td>Ви отримуєте володіння однією навичкою на вибір: Acrobatics, Athletics, Performance, Sleight of Hand або Stealth</td></tr><tr><td>Експерт Інструментів (Tools Expert)</td><td>Ви отримуєте володіння одним інструментом на вибір</td></tr><tr><td>Експерт Беззбройного Бою (Unarmed Combat Expert)</td><td>Коли ви влучаєте беззбройним ударом і завдаєте шкоди, атака завдає додатково 1d4 дроблячої шкоди</td></tr><tr><td>Експерт Зброї (Weapon Expert)</td><td>Оберіть тип простої або військової зброї (наприклад, Spear або Longbow). Якщо ви не володієте нею — отримуєте володіння. Якщо вже володієте — можете використовувати її властивість майстерності</td></tr></table></div><div class="soft-gap"></div><h3>Empower: Тренування (Training)</h3><p>Коли ви віддаєте наказ Empower цьому об’єкту, найманці проводять тренування протягом наступних 7 днів.</p><p>Будь-який персонаж, який тренується тут щонайменше 8 годин щодня, отримує перевагу після завершення тренувального періоду.</p><p>Тип цієї переваги залежить від обраного тренера (див. таблицю Досвідчені Тренери).</p><p>Ефект триває 7 днів.</p><div class="soft-gap"></div>
+  </section>
+</article>
+<article class="card" data-title="зала трофеїв" data-level="9 рівня" data-order="Research">
+  <header class="card-head research">
+    <div class="num">19</div>
+    <div class="title-wrap"><div class="icon">🏆</div><h2>Зала Трофеїв</h2><div class="subtitle">Об’єкт бастіону 9 рівня</div></div>
+  </header>
+  <section class="meta">
+    <div><b>Передумова</b><span>Відсутня</span></div>
+    <div><b>Простір</b><span>Просторий</span></div>
+    <div><b>Найманці</b><span>1</span></div>
+    <div><b>Наказ</b><span class="tag research">Research</span></div>
+  </section>
+  <section class="content">
+    <p>Ця кімната містить колекцію пам’ятних речей, таких як зброя зі старих битв, опудала голів убитих істот, дрібнички з підземель і руїн, а також трофеї, передані від предків.</p><div class="soft-gap"></div><h3>Опції Дослідження (Research Options)</h3><p>Коли ви віддаєте наказ Research цьому об’єкту, оберіть одну з наступних опцій:</p><div class="soft-gap"></div><h3>Research: Знання (Lore)<br>Ви доручаєте найманцю дослідити тему на ваш вибір.</h3><p>Тема може бути легендою, будь-яким типом істот або відомим предметом. Вона не обов’язково має бути безпосередньо пов’язана з експонатами в кімнаті, оскільки трофеї можуть слугувати підказками для дослідження широкого кола тем.</p><p>Робота займає 7 днів. Після завершення дослідження найманець отримує до трьох достовірних фактів про цю тему, які раніше були вам невідомі, і передає ці знання під час наступної розмови з вами.</p><p>Яку саме інформацію ви дізнаєтеся — визначає Майстер Підземелля (DM).</p><div class="soft-gap"></div><h3>Research: Трофей-Дрібничка (Trinket Trophy)<br>Ви доручаєте найманцю знайти дрібничку, яка може бути вам корисною.</h3><p>Робота займає 7 днів. Після завершення дослідження киньте будь-який кубик:</p><p>якщо випадає непарне число — найманець не знаходить нічого корисного;</p><p>якщо випадає парне число — найманець знаходить магічний предмет.</p><p>Киньте по таблиці Implements — Common у розділі 7, щоб визначити, який саме предмет знайдено.</p><div class="soft-gap"></div>
+  </section>
+</article>
+  </main>
+
+  <footer class="no-print footer">Порада: у вікні друку обери A4, поля «мінімальні», масштаб 90–100%. Картки самі переносяться між сторінками.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
